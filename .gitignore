@@ -1,0 +1,69 @@
+# =====================================================================
+# ApexDrive - .gitignore (Unreal Engine 5.3, Windows)
+# Never commit generated files: only source, config, and assets.
+# Binary assets ARE tracked, but through Git LFS (see .gitattributes).
+# =====================================================================
+
+# --- Visual Studio / Rider -------------------------------------------
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+.vsconfig
+
+# --- Unreal generated folders ----------------------------------------
+# These are all reproducible from Source + Content; never commit them.
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+Plugins/**/Saved/
+Plugins/**/DerivedDataCache/
+# NOTE: Build/ is NOT ignored on purpose - it contains the Windows icon
+# and entitlement files, which are source artifacts and must be tracked.
+
+# --- Unreal generated / transient files -------------------------------
+*.uasset.tmp
+*.umap.tmp
+*.pdb
+*.o
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+*.ilk
+*.exp
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.log
+*.user
+*.aps
+*.ncb
+*.pak
+*.uprojectdirs
+*_BuiltData.uasset
+*.xcodeproj
+*.xcworkspace
+
+# --- Tooling / workspace metadata --------------------------------------
+.freebuff/
+
+# --- OS junk ----------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Backup / editor droppings ----------------------------------------
+*.bak
+*~
